@@ -1,0 +1,24 @@
+{
+  "name": "rischio",
+  "displayName": "Rischio",
+  "version": "1.0.0",
+  "description": "Geotechnical and hydraulic design software. Your agent builds, changes and calculates retaining walls, footings, piles and open channels in Rischio, with the same engine as the editor.",
+  "author": {
+    "name": "Rischio S.A.S.",
+    "email": "hello@rischio.io"
+  },
+  "homepage": "https://rischio.io/docs/ai/mcp/",
+  "repository": "https://github.com/a-gracia/rischio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "geotechnical-engineering",
+    "civil-engineering",
+    "retaining-walls",
+    "foundations",
+    "piles",
+    "open-channels",
+    "aashto-lrfd",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
