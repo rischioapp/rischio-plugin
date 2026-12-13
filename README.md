@@ -2,11 +2,11 @@
 
 [Rischio](https://rischio.io) is geotechnical and hydraulic design software: retaining walls, footings, piles and open channels. This plugin connects your agent to Rischio's MCP server, so it works on your Rischio models with the same engine as the editor.
 
-Everything the agent does lands in your studio, at [studio.rischio.io](https://studio.rischio.io), where you review it, keep editing it and hand in its calculation report. Every number comes from Rischio's engine.
+Everything the agent does lands in your studio, at [rischio.io/studio](https://rischio.io/studio), where you review it, keep editing it and hand in its calculation report. Every number comes from Rischio's engine.
 
 ## What it adds
 
-One MCP server, `https://studio.rischio.io/mcp`, with eight tools:
+One MCP server, `https://rischio.io/mcp`, with eight tools:
 
 | Tool | What it does |
 | --- | --- |
@@ -33,7 +33,7 @@ You need a Rischio account whose plan includes agents: Professional, its 14-day 
 {
   "mcpServers": {
     "rischio": {
-      "url": "https://studio.rischio.io/mcp"
+      "url": "https://rischio.io/mcp"
     }
   }
 }
